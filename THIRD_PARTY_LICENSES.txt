@@ -1,0 +1,100 @@
+THIRD-PARTY SOFTWARE AND DATA
+=============================
+
+Sapere itself is proprietary (see LICENSE). It is distributed with the
+components below, each under its own license.
+
+
+================================================================================
+SEPARATE PROGRAM (included in the app, not linked into it)
+================================================================================
+
+Concord v0.1.1+3
+https://github.com/concord-net/concord
+License: GNU General Public License v3.0 or later
+
+Sapere runs Concord as an independent process and talks to it over a local
+interface. The official binary is included without source changes; it is only
+re-signed so that macOS will run it.
+
+Corresponding source code for this version:
+https://github.com/concord-net/concord/tree/v0.1.1%2B3
+
+Files inside Sapere.app/Contents/Resources:
+  concord-LICENSE      full text of the GNU GPL v3
+  concord-NOTICES.md   third-party notices published by the Concord project
+
+Sapere can later update Concord from its official GitHub releases. The source
+of each version is available under the matching tag in the same repository.
+
+
+================================================================================
+DATA FILES (included in the app, loaded by Concord)
+================================================================================
+
+--------------------------------------------------------------------------------
+Country.mmdb - IP address to country data
+--------------------------------------------------------------------------------
+
+This product includes GeoLite Data created by MaxMind, available from
+https://www.maxmind.com.
+
+Built by Loyalsoldier/geoip: https://github.com/Loyalsoldier/geoip
+License: Creative Commons Attribution-ShareAlike 4.0 International
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Loyalsoldier/geoip changed the original GeoLite2 Country data: it replaced the
+mainland China ranges with data from gaoyifan/china-operator-ip (MIT,
+Copyright (c) 2017 Yifan Gao) and added categories for some online services.
+Sapere obtains the file from MetaCubeX/meta-rules-dat and does not change it.
+
+--------------------------------------------------------------------------------
+GeoSite.dat - domain categories
+--------------------------------------------------------------------------------
+
+Built by MetaCubeX/meta-rules-dat: https://github.com/MetaCubeX/meta-rules-dat
+License: GNU General Public License v3.0 (same text as concord-LICENSE)
+Sapere does not change this file. The data and the scripts that build it are
+in the repository above, which names these sources:
+
+  v2fly/domain-list-community      MIT, Copyright (c) 2018-2019 V2Ray
+  felixonmars/dnsmasq-china-list   WTFPL v2, Copyright (c) 2013 Felix Yan
+  gfwlist/gfwlist                  LGPL-2.1
+  cokebar/gfwlist2dnsmasq          GPL-3.0 (conversion script)
+  crazy-max/WindowsSpyBlocker      MIT, Copyright (c) 2016-2022 CrazyMax
+  XIU2/TrackersListCollection      GPL-3.0
+  xishang0128/rules                no license stated in its repository
+
+The MIT license text is the same as the one printed under libyaml below.
+
+
+================================================================================
+LIBRARY (linked into Sapere)
+================================================================================
+
+--------------------------------------------------------------------------------
+libyaml 0.2.5
+https://github.com/yaml/libyaml
+License: MIT
+--------------------------------------------------------------------------------
+
+Copyright (c) 2017-2020 Ingy döt Net
+Copyright (c) 2006-2016 Kirill Simonov
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of
+this software and associated documentation files (the "Software"), to deal in
+the Software without restriction, including without limitation the rights to
+use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies
+of the Software, and to permit persons to whom the Software is furnished to do
+so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

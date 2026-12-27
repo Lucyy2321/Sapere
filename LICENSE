@@ -1,0 +1,38 @@
+Sapere Proprietary License
+
+Copyright © 2026 Sapere. All rights reserved.
+
+PROPRIETARY SOFTWARE
+The Sapere application, its two privileged helpers (SapereProxyHelper and
+SapereGuard) and their original source code are proprietary software owned
+by the author of Sapere.
+
+LICENSE GRANT
+You may download, install and use the official compiled releases of Sapere,
+free of charge, subject to the terms of this license.
+
+RESTRICTIONS
+Except to the extent permitted by applicable law, you may not, without prior
+written permission:
+- Modify, sell, sublicense or redistribute Sapere
+- Distribute Sapere, or a modified copy of it, under another name or icon
+- Use the Sapere name or icon in a way that suggests your product is Sapere
+  or is endorsed by its author
+- Reverse engineer, decompile or disassemble Sapere
+- Remove or alter any copyright, license or attribution notice
+
+THIRD-PARTY COMPONENTS
+Sapere is distributed together with third-party programs, libraries and
+data, listed in THIRD_PARTY_LICENSES.txt. Each is governed by its own
+license, not by this one. In particular, the Concord core is a separate
+program under the GNU General Public License. Nothing in this license
+restricts any right those licenses give you, including the right to copy,
+modify, replace, reverse engineer and redistribute those components.
+
+DISCLAIMER
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. TO THE EXTENT PERMITTED
+BY APPLICABLE LAW, IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY CLAIM,
+DAMAGES OR OTHER LIABILITY ARISING FROM, OUT OF OR IN CONNECTION WITH THE
+SOFTWARE OR ITS USE.
