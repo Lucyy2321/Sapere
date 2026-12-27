@@ -10,6 +10,11 @@ Sapere is only a client. It **does not provide proxy servers, subscriptions or a
 
 > The app's interface is currently available in Simplified Chinese only. Where this page mentions a button or page, its Chinese name is given as well.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/groups-dark.png">
+  <img src="images/groups-light.png" alt="Policy groups page, with subscription nodes on the left and groups on the right">
+</picture>
+
 ## Features
 
 - **Subscriptions and nodes**: import Clash / Mihomo subscriptions, edit nodes, chain them through a relay, and export your configuration.
@@ -21,6 +26,24 @@ Sapere is only a client. It **does not provide proxy servers, subscriptions or a
 - **Backup and restore**: save subscriptions, rules, modules and settings to an encrypted file, for moving to another Mac or recovering your setup.
 
 The interface is built with SwiftUI, and the core is the open-source [Concord](https://github.com/concord-net/concord).
+
+## Screenshots
+
+These screenshots, and the policy groups page above, use sample data.
+
+**Routing rules (分流规则)**: see the target policy and current node of every rule
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/rules-dark.png">
+  <img src="images/rules-light.png" alt="Routing rules page">
+</picture>
+
+**IP and stability (IP 与稳定性)**: compare the IP quality score, stability and latency of your nodes
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/quality-dark.png">
+  <img src="images/quality-light.png" alt="IP and stability page">
+</picture>
 
 ## Requirements
 

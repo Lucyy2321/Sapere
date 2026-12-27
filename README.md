@@ -8,6 +8,11 @@ macOS 原生代理客户端。
 
 Sapere 只是客户端，**不提供节点、订阅或任何网络服务**，配置需要自行准备。
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/groups-dark.png">
+  <img src="images/groups-light.png" alt="策略组页面：左侧是订阅节点，右侧是策略组">
+</picture>
+
 ## 功能
 
 - **订阅与节点**：导入 Clash / Mihomo 格式的订阅，编辑节点，设置中转，导出配置。
@@ -19,6 +24,24 @@ Sapere 只是客户端，**不提供节点、订阅或任何网络服务**，配
 - **备份与恢复**：将订阅、规则、模块和设置保存为加密文件，方便换机或恢复。
 
 界面使用 SwiftUI 开发，内核采用开源的 [Concord](https://github.com/concord-net/concord)。
+
+## 截图
+
+以下截图和上方的策略组页面均使用示例数据。
+
+**分流规则**：查看每条规则的目标策略和当前节点
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/rules-dark.png">
+  <img src="images/rules-light.png" alt="分流规则页面">
+</picture>
+
+**IP 与稳定性**：比较各节点的 IP 质量评分、稳定性和延迟
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/quality-dark.png">
+  <img src="images/quality-light.png" alt="IP 与稳定性页面">
+</picture>
 
 ## 系统要求
 
