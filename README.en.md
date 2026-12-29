@@ -66,6 +66,8 @@ These screenshots, and the policy groups page above, use sample data.
 
 Please download Sapere from this repository only. Installers from other sources are not published by this project and may have been modified.
 
+Later versions can be installed from Settings → Software Update (软件更新). Versions 1.0.2 and earlier have to be updated by hand once.
+
 You are asked for an administrator password only by features that need system access, such as the system proxy, Tun and leak protection. It is used to authorize the change or install a helper.
 
 ## Uninstalling
@@ -98,6 +100,7 @@ Some features need to connect to external services:
 | Latency tests | Cloudflare, or the test address in your configuration | Can be run manually. The core also runs them regularly for url-test and fallback groups |
 | Stability tests | Test addresses of Cloudflare, Google and Apple, some of them customizable | Optional. Run manually, or on a schedule if you turn it on |
 | Exit IP and IP quality lookups | ipify, IPPure, ipapi.is, proxycheck.io, AbuseIPDB, Scamalytics | Optional. Each service can be turned off. AbuseIPDB and Scamalytics need your own API key |
+| App updates | GitHub | Optional. Automatic updates are off by default |
 | Core updates | GitHub | Optional. Automatic updates are off by default |
 | Geo database updates | GitHub | Optional. Manual only |
 
