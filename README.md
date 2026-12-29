@@ -1,3 +1,7 @@
+<div align="center">
+
+<img src="images/icon.png" width="128" height="128" alt="Sapere 的应用图标">
+
 # Sapere
 
 **简体中文** · [English](README.en.md)
@@ -5,6 +9,8 @@
 macOS 原生代理客户端。
 
 [下载](../../releases) · [使用许可](LICENSE) · [第三方许可](THIRD_PARTY_LICENSES.txt)
+
+</div>
 
 Sapere 只是客户端，**不提供节点、订阅或任何网络服务**，配置需要自行准备。
 

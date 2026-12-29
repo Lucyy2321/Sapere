@@ -1,3 +1,7 @@
+<div align="center">
+
+<img src="images/icon.png" width="128" height="128" alt="Sapere app icon">
+
 # Sapere
 
 [简体中文](README.md) · **English**
@@ -5,6 +9,8 @@
 A native proxy client for macOS.
 
 [Download](../../releases) · [License](LICENSE) · [Third-party licenses](THIRD_PARTY_LICENSES.txt)
+
+</div>
 
 Sapere is only a client. It **does not provide proxy servers, subscriptions or any network service**. You need to bring your own configuration.
 
