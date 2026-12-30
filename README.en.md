@@ -24,8 +24,11 @@ Sapere is only a client. It **does not provide proxy servers, subscriptions or a
 ## Features
 
 - **Subscriptions and nodes**: import Clash / Mihomo subscriptions, edit nodes, chain them through a relay, and export your configuration.
-- **Policy groups and rules**: arrange groups by drag and drop, manage rules in a table, and undo changes.
-- **System proxy and Tun**: Tun mode also covers apps that ignore the system proxy.
+- **Policy groups**: arrange nodes and groups by drag and drop, and undo changes.
+- **Routing by website or app**: pick a website, service or app, then the policy group or region it should use. Sapere explains the effect before you save, and you can undo it. Keywords, IP ranges, countries or regions, and rule sets are supported too.
+- **Route lookup**: search for a website or service to see which policy group it uses and which rule decides that. Rules carry service labels, and you can filter by label.
+- **Connection sources**: see which app each connection comes from.
+- **System proxy and Tun**: Tun mode also covers apps that ignore the system proxy. To route by app in Tun mode, first turn on Identify All Apps (识别全部应用) on the Network Tools page (网络工具) and authorize it once.
 - **IP quality and stability**: check the reputation of a node's exit IP, measure latency, jitter and failure rate, and optionally group nodes by the results.
 - **Leak protection**: stop the websites you choose from being reached directly, bypassing the proxy.
 - **Modules**: supports Surge modules, Loon plugins, Quantumult X snippets, Stash overrides and Surge panels.
@@ -37,7 +40,14 @@ The interface is built with SwiftUI, and the core is the open-source [Concord](h
 
 These screenshots, and the policy groups page above, use sample data.
 
-**Routing rules (分流规则)**: see the target policy and current node of every rule
+**New route (新建分流)**: choose a website and where it should go, and see what will change before you save
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/route-dark.png">
+  <img src="images/route-light.png" width="520" alt="New route panel, sending ChatGPT through nodes in the United States">
+</picture>
+
+**Routing rules (分流规则)**: see the service label, target policy and source of every rule
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="images/rules-dark.png">
@@ -106,6 +116,7 @@ Some features need to connect to external services:
 
 - An IP quality lookup sends the IP address being checked to the services you have enabled.
 - API keys are stored encrypted on your Mac and sent only to the service they belong to. Please follow each service's terms. For example, AbuseIPDB's free plan is for non-commercial use only.
+- Apps and website labels are identified on your Mac. Nothing is uploaded for this.
 - Modules can run scripts and may connect to other websites. Install only modules you trust.
 
 ## Licensing
