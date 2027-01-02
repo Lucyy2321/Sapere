@@ -28,7 +28,7 @@ Sapere is only a client. It **does not provide proxy servers, subscriptions or a
 - **Routing by website or app**: pick a website, service or app, then the policy group or region it should use. Sapere explains the effect before you save, and you can undo it. Keywords, IP ranges, countries or regions, and rule sets are supported too.
 - **Route lookup**: search for a website or service to see which policy group it uses and which rule decides that. Rules carry service labels, and you can filter by label.
 - **Connection sources**: see which app each connection comes from.
-- **Traffic statistics**: see how much traffic each app and node used today, this month and last month. Recording websites is optional.
+- **Traffic statistics**: see how much traffic each app and node used today, this month and last month. Click an app to see which nodes it went through. Recording websites is optional.
 - **System proxy and Tun**: Tun mode also covers apps that ignore the system proxy. To route by app in Tun mode, first turn on Identify All Apps (识别全部应用) on the Network page (网络) and authorize it once.
 - **Automatic switching by network**: turn the system proxy or Tun on or off, or change the outbound mode, when you join your home or office network. Your previous settings return when you leave.
 - **Sharing on the local network**: let phones, tablets and other devices use the proxy on this Mac. The app lists the address and port to enter.
